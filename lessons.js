@@ -118,6 +118,17 @@ app.get('/users/:username/profile', (req,res) =>{
 
 
 
+
+
+// LESSON 3: Sequalize: ORM for NodeJS
+// Data persistence
+// ORM is a design pattern, a package of NODE.js
+
+
+
+
+
+
 // app.listen(3000, ()=>{
 //     console.log("server has started on http://localhost:3000");
 // })  

@@ -1,9 +1,8 @@
 const moment  = require('moment')
 const customers = require('./customers');
-
+// const customers = require('./customer')
 function getAllCustomers(req,res){
     let result = customers
-    
     // getting gender
     if (req.query.gender){
         result = customers.filter((customer) => customer.gender == req.query.gender )
@@ -25,7 +24,7 @@ function getAllCustomers(req,res){
             return createdAt >= req.query.createdFrom && createdAt <= req.query.createdTo
         })
     }
-    
+    result = Customer.findAll()
     res.send(result)
 }
 
